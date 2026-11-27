@@ -16,3 +16,4 @@ print(f"consultation fee : RS. {fee:.2F}")
 
 if is_first_visit:
     print("please bring a photo id and past reports.")
+    
